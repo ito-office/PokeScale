@@ -1,0 +1,57 @@
+/* カード全体のスタイル */
+.card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  width: 280px;
+  text-align: center;
+  position: relative;
+  border: 3px solid #e0e0e0;
+}
+
+/* 伝説のポケモンのスタイル */
+.legendary {
+  border-color: #ffd700;
+  background: linear-gradient(145deg, #ffffff, #fffdf0);
+  box-shadow: 0 8px 30px rgba(255, 215, 0, 0.3);
+}
+
+.pokemonImg {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+}
+
+.pokemonName {
+  margin: 12px 0;
+  font-size: 20px;
+  color: #222;
+  text-transform: uppercase;
+}
+
+/* 簡易的なステータス表示 */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  background: #f9f9f9;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 11px;
+  color: #888;
+}
+
+.value {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}

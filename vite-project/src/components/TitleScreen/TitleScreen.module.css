@@ -1,0 +1,65 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  padding: 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 3rem;
+  color: #333;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+.menuArea {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 320px; /* スマホで押しやすい幅 */
+}
+
+.gameBtn {
+  padding: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+/* ポーカーボタンの色（例: 空色） */
+.poker {
+  background: linear-gradient(135deg, #4da3ff, #0066cc);
+}
+
+/* ブラックジャックボタンの色（例: レモンイエロー/ゴールド系） */
+.blackjack {
+  background: linear-gradient(135deg, #ffd700, #e6b800);
+  color: #333; /* 黄色背景なので文字は暗めに */
+}
+
+.gameBtn:active {
+  transform: scale(0.98);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.description {
+  font-size: 0.85rem;
+  margin-top: 8px;
+  display: block;
+  opacity: 0.8;
+}
